@@ -1,1 +1,3 @@
-Here will be some technical info about created pages.
+There will be some technical info about created pages.
+
+### BetweenPage
