@@ -8,4 +8,4 @@ There will be some technical info about created pages.
 |Properties|
 |:---------|
 |**socket** → [socket_io_client.Socket](https://pub.dev/packages/socket_io_client) <br /> ***final*** Socket with which a player connects after choosing game options.|
-|**category** → String <br /> ***final*** Socket with which a player connects after choosing game options.|
+|**category** → [String](https://api.flutter.dev/flutter/dart-core/String-class.html) <br /> ***final*** Chosen by user category.|
