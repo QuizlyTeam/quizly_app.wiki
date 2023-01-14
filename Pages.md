@@ -8,4 +8,4 @@ There will be some technical info about created pages.
 |Properties|
 |:---------|
 |**socket** → socket_io_client.Socket <br /> ***final*** Socket with which a player connects after choosing game options.|
-|:-----------------------------------------------------------------------------------------------------------------------|
+|**socket** → socket_io_client.Socket <br /> ***final*** Socket with which a player connects after choosing game options.|
