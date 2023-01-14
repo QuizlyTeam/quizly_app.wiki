@@ -6,4 +6,5 @@ There will be some technical info about created pages.
 #### Implementation
  [quizly_app](https://github.com/QuizlyTeam/quizly_app)/[lib](https://github.com/QuizlyTeam/quizly_app/tree/master/lib)/[pages](https://github.com/QuizlyTeam/quizly_app/tree/master/lib/pages)/between_page.dart <br />
 #### Properties
-**socket** → socket_io_client.Socket
+**socket** → socket_io_client.Socket <be \>
+***final*** Socket with which a player connects after choosing game options.
