@@ -1,2 +1,2 @@
 ## Brief
-QuizlyApp is a simple quiz application, based on [Trivia API](https://the-trivia-api.com/), which allows you to play quizzes solo, with friends, or with strangers. Moreover, you can create your quiz and challenge your friends.
+QuizlyApp is a simple quiz application, which allows you to play quizzes, provided by our [ContentAPI](https://github.com/QuizlyTeam/ContentApi), from various categories and on some difficulty levels, solo, with friends, or with strangers. Moreover, you can create your quiz and challenge your friends.
