@@ -9,13 +9,16 @@ When you first run the application you will see this screen. It has 5 functional
 1. If you don't have an account you can register yourself using email (we will describe this a little bit later).
 1. If you don't want to log in you can always play as a guest, but you won't have access to statistics and creating quizzes.
 
-## Creating account
+## Creating an account
 After clicking ***Register*** on the logging page you are only a few steps away from creating an account. First, you have to give your email address and set a password, and after this, you have to choose your nickname. <br />
 ![Register 1](https://drive.google.com/uc?export=view&id=1nAjIGb_5V2v5LM6XUcKOy-GdihQzXrJ4)
 ![Register 2](https://drive.google.com/uc?export=view&id=1_rsjxApbabUegJ11D9lPFGTQ-l_K4n6z)
 
 ## Main menu
+After you finally created an account/logged in/decided to play as a guest, you will see this main menu page with only two buttons. They work pretty straightforwardly.
 ![Menu](https://drive.google.com/uc?export=view&id=1a3oqqSoFNSSmVz44_0Eg8gbxSzjwMYkA)
+1. Play - simply takes to you to the game form.
+1. My Quizzes - only for logged users, leads to your quizzes.
 
 ## Game form
 
