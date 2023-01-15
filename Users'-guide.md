@@ -31,15 +31,15 @@ As you can see, the game form has 3 tabs, we will discuss each of them starting 
 1. Difficulty level of the questions you will get.
 1. Button to actually start the game.
 
+![Enter ID](https://drive.google.com/uc?export=view&id=1Ay8Hf_aLwfda8c_hhBRatf3GUC0Wawbs) <br />
+The second tab gives you the possibility to enter your room id, and join the already-created game. Clicking play takes you to the waiting room.
+
 ## Game room 
 When you filed out the game form, you will be taken to the waiting room. Here are all the important things about your game. <br />
 ![Room](https://drive.google.com/uc?export=view&id=1c3rLk57Ajj34Optw36Y2Oav8izHOt-aW)
 1. Ready players - shows how many players are ready to play and how many the room can accept.
 1. Room id - you can share it with your friends, to make them face you in this quiz. But hurry up! You only have 30 seconds.
 1. Copying room id to the clipboard may help to share it. 
-
-![Enter ID](https://drive.google.com/uc?export=view&id=1Ay8Hf_aLwfda8c_hhBRatf3GUC0Wawbs) <br />
-The second tab gives you the possibility to enter your room id, and join the already-created game. Clicking play takes you to the waiting room.
 
 ## Game
 When everyone joins the game or 30 seconds pass the actual game will start. You will see something like this. <br />
