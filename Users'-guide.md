@@ -21,7 +21,16 @@ After you finally created an account/logged in/decided to play as a guest, you w
 1. My Quizzes - only for logged users, leads to your quizzes.
 
 ## Game form
+As you can see, the game form has 3 tabs, we will discuss each of them starting from ***Custom***
 ![Tab1](https://drive.google.com/uc?export=view&id=1rV7ylXAkw3zm-OZk0PhIa3MXQhvljHfF)
+1. Tab bar - switches between forms of game form.
+1.
+1.
+1.
+1.
+1.
+1.
+1.
 
 ## Game
 
