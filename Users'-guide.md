@@ -61,7 +61,8 @@ On this page, you can see all your quizzes and create one by clicking the button
 ## Creating a quiz
 
 ## User's stats
+When you are in the main menu you can see a profile icon in the left top corner. It's a feature available only for logged users. By clicking it you can see your all-time stats.<br />
 ![Account](https://drive.google.com/uc?export=view&id=16rNYU9nJ2wL4anoagw3xQNoywkCJ3uDr)
 1. Your nickname.
 1. Your ratio (win/lose) expressed as a progress bar. 
-1. Stats about your account: ratio win/lose, favourite category, highest score.
+1. Stats about your account: ratio win/lose, favorite category, highest score.
