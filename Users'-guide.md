@@ -61,3 +61,4 @@ On this page, you can see all your quizzes and create one by clicking the button
 ## Creating a quiz
 
 ## User's stats
+![Account](https://drive.google.com/uc?export=view&id=16rNYU9nJ2wL4anoagw3xQNoywkCJ3uDr)
