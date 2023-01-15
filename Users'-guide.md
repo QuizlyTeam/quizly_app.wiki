@@ -38,7 +38,8 @@ When you filed out the game form, you will be taken to the waiting room. Here ar
 1. Room id - you can share it with your friends, to make them face you in this quiz. But hurry up! You only have 30 seconds.
 1. Copying room id to the clipboard may help to share it. 
 
-![Enter ID](https://drive.google.com/uc?export=view&id=1Ay8Hf_aLwfda8c_hhBRatf3GUC0Wawbs)
+![Enter ID](https://drive.google.com/uc?export=view&id=1Ay8Hf_aLwfda8c_hhBRatf3GUC0Wawbs) <br />
+The second tab gives you the possibility to enter your room id, and join the already-created game. Clicking play takes you to the waiting room.
 
 ## Game
 When everyone joins the game or 30 seconds pass the actual game will start. You will see something like this. <br />
