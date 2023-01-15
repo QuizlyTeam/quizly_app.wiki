@@ -32,10 +32,13 @@ As you can see, the game form has 3 tabs, we will discuss each of them starting 
 1. Button to actually start the game.
 
 ## Game room
+![Room](https://drive.google.com/uc?export=view&id=1c3rLk57Ajj34Optw36Y2Oav8izHOt-aW)
 
 ## Game
+![Game](https://drive.google.com/uc?export=view&id=1CDdigieS_M8RTBkpN124YB95lzNTZvdv)
 
 ## Game table
+![Score](https://drive.google.com/uc?export=view&id=1EPR4fke7vbgUVD5IS1wicp9GI0FjDvfY)
 
 ## My quizzes
 
