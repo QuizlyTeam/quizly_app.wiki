@@ -35,9 +35,8 @@ As you can see, the game form has 3 tabs, we will discuss each of them starting 
 The second tab gives you the possibility to enter your room id, and join the already-created game. Clicking play takes you to the waiting room. <br />
 ![Enter ID](https://drive.google.com/uc?export=view&id=1kda2J-PP4QGj-YVWxbWQ0mm8W6ndDY7z) <br />
 1. Chose a maximal number of players.
-1. This whole widget is a button that accepts the quiz and starts the game. 
-1. 
-1.
+1. This whole widget is representing one of the quizzes.
+1. Button which starts a game.
 
 ## Game room 
 When you filed out the game form, you will be taken to the waiting room. Here are all the important things about your game. <br />
