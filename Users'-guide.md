@@ -23,14 +23,15 @@ After you finally created an account/logged in/decided to play as a guest, you w
 ## Game form
 As you can see, the game form has 3 tabs, we will discuss each of them starting from ***Custom***
 ![Tab1](https://drive.google.com/uc?export=view&id=1rV7ylXAkw3zm-OZk0PhIa3MXQhvljHfF)
-1. Tab bar - switches between forms of game form.
-1.
-1.
-1.
-1.
-1.
-1.
-1.
+1. Tab bar - switches between forms of the game form.
+1. A maximum number of players in the room - range between 1 and 10.
+1. Transports you to a page where you have to choose a category.
+1. Transports you to the page where you have to choose game tags.
+1. Number of questions that the quiz will contain - range from 5 to 20, a step every 5.
+1. Difficulty level of the questions you will get.
+1. Button to actually start the game.
+
+## Game room
 
 ## Game
 
