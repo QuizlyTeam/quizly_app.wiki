@@ -55,8 +55,13 @@ The game table is shown after every game and contains a ranking of players, with
 ![Score](https://drive.google.com/uc?export=view&id=1EPR4fke7vbgUVD5IS1wicp9GI0FjDvfY)
 
 ## My quizzes
-On this page, you can see all your quizzes and create one by clicking the button ***Create quiz***.
+On this page, you can see all your quizzes and create one by clicking the button ***Create quiz***. <br />
 ![User quizzes](https://drive.google.com/uc?export=view&id=1cXcsdkqqBuPTXnbVHM6cDzoaZllDX1si)
+1. Edit a quiz.
+1. Delete a quiz.
+1. Create a quiz.
+
+Editing and creating take you to the same screen but in editing mode you already have inserted values.
 
 ## Creating a quiz
 You can see two tabs here, one is for the general settings of your quiz, and in the second you can add questions to your quiz. <br />
