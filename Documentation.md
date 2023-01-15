@@ -1,1 +1,1 @@
-Under this [link]([https://quizlyteam.github.io/quizly_app/](https://quizlyteam.github.io/quizly_app/?fbclid=IwAR3t5mOyW3O-e2Pr7it6Dl7AAj8QnVk36XMbZc7OxBWMC1O4maM7_D-3Rls)) documentation of our frontend app is hiding!
+Under this, [link](https://quizlyteam.github.io/quizly_app/](https://quizlyteam.github.io/quizly_app/?fbclid=IwAR3t5mOyW3O-e2Pr7it6Dl7AAj8QnVk36XMbZc7OxBWMC1O4maM7_D-3Rls) documentation of our frontend app is hiding!
