@@ -62,3 +62,6 @@ On this page, you can see all your quizzes and create one by clicking the button
 
 ## User's stats
 ![Account](https://drive.google.com/uc?export=view&id=16rNYU9nJ2wL4anoagw3xQNoywkCJ3uDr)
+1. Your nickname.
+1. Your ratio (win/lose) expressed as a progress bar. 
+1. Stats about your account: ratio win/lose, favourite category, highest score.
