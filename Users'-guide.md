@@ -78,6 +78,13 @@ Adding a quiz is possible in the second tab. <br />
 1. Delete the question.
 1. Add a question.
 
+Adding a question takes you to the question form.
+![Creating quiz](https://drive.google.com/uc?export=view&id=1Mnwxr9mFYdZRLkXWSIzMTGIfQis-0bJ9)
+1. Type the question's content.
+1. Type the correct answer to the question.
+1. Type some incorrect answers (or correct if they are the same as the correct answer).
+1. Add a question to the quiz.
+
 ## User's stats
 When you are in the main menu you can see a profile icon in the left top corner. It's a feature available only for logged users. By clicking it you can see your all-time stats.<br />
 ![Account](https://drive.google.com/uc?export=view&id=16rNYU9nJ2wL4anoagw3xQNoywkCJ3uDr)
