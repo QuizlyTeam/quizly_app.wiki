@@ -56,6 +56,7 @@ The game table is shown after every game and contains a ranking of players, with
 
 ## My quizzes
 On this page, you can see all your quizzes and create one by clicking the button ***Create quiz***.
+![User quizzes](https://drive.google.com/uc?export=view&id=1cXcsdkqqBuPTXnbVHM6cDzoaZllDX1si)
 
 ## Creating a quiz
 You can see two tabs here, one is for the general settings of your quiz, and in the second you can add questions to your quiz. <br />
@@ -66,7 +67,7 @@ You can see two tabs here, one is for the general settings of your quiz, and in 
 1. You set a difficulty level of questions.
 1. After you add some questions you can click ***Create!***.
 
-Adding quiz is possible in second tab. <br />
+Adding a quiz is possible in the second tab. <br />
 ![Creating quiz](https://drive.google.com/uc?export=view&id=1mNxJjj16iI3LumIevHch2U59ZXfVo-f8)
 1. Edit the question.
 1. Delete the question.
