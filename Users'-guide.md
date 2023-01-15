@@ -33,7 +33,7 @@ As you can see, the game form has 3 tabs, we will discuss each of them starting 
 
 ![Enter ID](https://drive.google.com/uc?export=view&id=1Ay8Hf_aLwfda8c_hhBRatf3GUC0Wawbs) <br />
 The second tab gives you the possibility to enter your room id, and join the already-created game. Clicking play takes you to the waiting room. <br />
-![Enter ID](https://drive.google.com/uc?export=view&id=1Ay8Hf_aLwfda8c_hhBRatf3GUC0Wawbs) <br />
+![Enter ID](https://drive.google.com/uc?export=view&id=1kda2J-PP4QGj-YVWxbWQ0mm8W6ndDY7z) <br />
 1. Chose a maximal number of players.
 1. This whole widget is a button that accepts the quiz and starts the game. 
 1. 
@@ -65,7 +65,7 @@ You can see two tabs here, one is for the general settings of your quiz, and in 
 1. You chose the category of the quiz.
 1. You chose tags for the quiz.
 1. You set a difficulty level of questions.
-1. After you add some questions you can click ***Create quiz***.
+1. After you add some questions you can click ***Create!***.
 
 
 
