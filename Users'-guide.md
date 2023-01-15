@@ -21,6 +21,7 @@ After you finally created an account/logged in/decided to play as a guest, you w
 1. My Quizzes - only for logged users, leads to your quizzes.
 
 ## Game form
+![Tab1](https://drive.google.com/uc?export=view&id=1rV7ylXAkw3zm-OZk0PhIa3MXQhvljHfF)
 
 ## Game
 
