@@ -41,7 +41,7 @@ When you filed out the game form, you will be taken to the waiting room. Here ar
 ## Game
 When everyone joins the game or 30 seconds pass the actual game will start. You will see something like this. <br />
 ![Game](https://drive.google.com/uc?export=view&id=1CDdigieS_M8RTBkpN124YB95lzNTZvdv) <br />
-You can see a number of questions, a question, and 4 possible answers, but only one is correct. You have only 12 seconds to answer. If you chose the correct answer, clicked button will change color to green, if you chose the wrong answer, clicked button will change to red, and the button with the right answer will change its color to green. If 12 seconds pass and you don't choose anything, the right answer button will change its color to yellow. After 12 seconds from the appearance of the question you have 3 seconds to behold the right answer and then the game goes on.
+You can see a number of questions, a question, and 4 possible answers, but only one is correct. You have only 12 seconds to answer. If you chose the correct answer, clicked button will change color to green, if you chose the wrong answer, clicked button will change to red, and the button with the right answer will change its color to green. If 12 seconds pass and you don't choose anything, the right answer button will change its color to yellow. After 12 seconds from the appearance of the question you have 3 seconds to behold the right answer and then the game goes on. When the quiz ends you will be taken to **Game table**.
 
 ## Game table
 ![Score](https://drive.google.com/uc?export=view&id=1EPR4fke7vbgUVD5IS1wicp9GI0FjDvfY)
