@@ -61,6 +61,13 @@ On this page, you can see all your quizzes and create one by clicking the button
 ## Creating a quiz
 You can see two tabs here, one is for the general settings of your quiz, and in the second you can add questions to your quiz. <br />
 ![Creating quiz](https://drive.google.com/uc?export=view&id=1iJDv44bUR6bqB4Epg4h1T7Ve-fOAZGZM)
+1. You enter here quiz's title.
+1. You chose the category of the quiz.
+1. You chose tags for the quiz.
+1. You set a difficulty level of questions.
+1. After you add some questions you can click ***Create quiz***.
+
+
 
 ## User's stats
 When you are in the main menu you can see a profile icon in the left top corner. It's a feature available only for logged users. By clicking it you can see your all-time stats.<br />
