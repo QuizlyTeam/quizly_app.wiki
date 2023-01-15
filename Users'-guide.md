@@ -66,6 +66,8 @@ You can see two tabs here, one is for the general settings of your quiz, and in 
 1. You set a difficulty level of questions.
 1. After you add some questions you can click ***Create!***.
 
+![Creating quiz](https://drive.google.com/uc?export=view&id=1mNxJjj16iI3LumIevHch2U59ZXfVo-f8)
+
 
 
 ## User's stats
