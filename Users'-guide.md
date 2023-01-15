@@ -27,12 +27,16 @@ As you can see, the game form has 3 tabs, we will discuss each of them starting 
 1. A maximum number of players in the room - range between 1 and 10.
 1. Transports you to a page where you have to choose a category.
 1. Transports you to the page where you have to choose game tags.
-1. Number of questions that the quiz will contain - range from 5 to 20, a step every 5.
+1. Number of questions that the quiz will contain - the range from 5 to 20, a step every 5.
 1. Difficulty level of the questions you will get.
 1. Button to actually start the game.
 
-## Game room
+## Game room 
+When you filed out the game form, you will be taken to the waiting room. Here are all the important things about your game. <br />
 ![Room](https://drive.google.com/uc?export=view&id=1c3rLk57Ajj34Optw36Y2Oav8izHOt-aW)
+1. Ready players - shows how many players are ready to play and how many the room can accept.
+1. Room id - you can share it with your friends, to make them face you in this quiz. But hurry up! You only have 30 seconds.
+1. Copying room id to clipboard may help sharing it.
 
 ## Game
 ![Game](https://drive.google.com/uc?export=view&id=1CDdigieS_M8RTBkpN124YB95lzNTZvdv)
