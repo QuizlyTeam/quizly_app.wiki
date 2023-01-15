@@ -36,7 +36,8 @@ When you filed out the game form, you will be taken to the waiting room. Here ar
 ![Room](https://drive.google.com/uc?export=view&id=1c3rLk57Ajj34Optw36Y2Oav8izHOt-aW)
 1. Ready players - shows how many players are ready to play and how many the room can accept.
 1. Room id - you can share it with your friends, to make them face you in this quiz. But hurry up! You only have 30 seconds.
-1. Copying room id to the clipboard may help to share it. <br />
+1. Copying room id to the clipboard may help to share it. 
+
 ![Enter ID](https://drive.google.com/uc?export=view&id=1Ay8Hf_aLwfda8c_hhBRatf3GUC0Wawbs)
 
 ## Game
