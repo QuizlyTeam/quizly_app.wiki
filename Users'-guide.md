@@ -66,9 +66,11 @@ You can see two tabs here, one is for the general settings of your quiz, and in 
 1. You set a difficulty level of questions.
 1. After you add some questions you can click ***Create!***.
 
+Adding quiz is possible in second tab. <br />
 ![Creating quiz](https://drive.google.com/uc?export=view&id=1mNxJjj16iI3LumIevHch2U59ZXfVo-f8)
-
-
+1. Edit the question.
+1. Delete the question.
+1. Add a question.
 
 ## User's stats
 When you are in the main menu you can see a profile icon in the left top corner. It's a feature available only for logged users. By clicking it you can see your all-time stats.<br />
