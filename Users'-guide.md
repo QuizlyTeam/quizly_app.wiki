@@ -1,13 +1,13 @@
 Here is a detailed description of what you can do with our QuizlyApp. You will get to know every possible step, from logging in to checking your all-time statistics. Welcome to the tour.
 
 ## Logging in
-When you first run the application you will see this screen. It has 5 functionalities which are described below the image. <be />
+When you first run the application you will see this screen. It has 5 functionalities which are described below the image. <br />
 ![Logging in](https://drive.google.com/uc?export=view&id=1aUDskKMrvm1GAjq2L4zcnPDR1Rn3Wk1w)
 1. Email textbox - if you already have created an account you can type it here, then
 1. You have to enter a password, to your account, which you set when registering.  And after pressing the arrow on the right you proceed to the main menu.
 1. Logging by Facebook, Google, or Apple ID is also an option.
 1. If you don't have an account you can register yourself using email (we will describe this a little bit later).
-1. If you don't want to log in you can always play as guest, but you won't have access to statistics and creating quizzes.
+1. If you don't want to log in you can always play as a guest, but you won't have access to statistics and creating quizzes.
 ## Main menu
 ![Menu](https://drive.google.com/uc?export=view&id=1a3oqqSoFNSSmVz44_0Eg8gbxSzjwMYkA)
 
