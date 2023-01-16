@@ -16,7 +16,7 @@
 >IOS_IOS_CLIENT_ID = 
 >IOS_BUNDLE_ID = 
 
-```
+>```
 1. Open your favourite code editor ( for example Visual Studio Code or Android Studio ). Our guide is modeled on Android Studio IDE.
 2. Make sure you have installed flutter on your device and it doesn`t cause any problem. To check that type:
 ```
