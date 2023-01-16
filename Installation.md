@@ -1,6 +1,6 @@
 ## How to install the app? 
 > ❗ **NOTICE** ❗ \
-> You need to add `.env` to the `lib` directory, to access functions that use Firebase,\.
+> You need to add `.env` to the `lib` directory, to access functions that use Firebase.
 > It looks like this:
 >```
 >ANDROID_API_KEY = 
@@ -15,6 +15,7 @@
 >IOS_IOS_CLIENT_ID = 
 >IOS_BUNDLE_ID = 
 >```
+>Also don't forget to add `- lib/.env` in your assets in `pubsec.yaml`
 1. Open your favourite code editor ( for example Visual Studio Code or Android Studio ). Our guide is modeled on Android Studio IDE.
 2. Make sure you have installed flutter on your device and it doesn`t cause any problem. To check that type:
 ```
