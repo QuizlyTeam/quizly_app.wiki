@@ -1,7 +1,7 @@
 ## How to install the app? 
 > ❗ **NOTICE** ❗ \
-> You need to add `.env` to the `lib` directory, to access functions that use Firebase
-> it looks like this:
+> You need to add `.env` to the `lib` directory, to access functions that use Firebase,\.
+> It looks like this:
 >```
 >ANDROID_API_KEY = 
 >ANDROID_APP_ID = 
